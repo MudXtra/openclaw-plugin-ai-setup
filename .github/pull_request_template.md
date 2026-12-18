@@ -13,6 +13,10 @@
 - [ ] Relevant typecheck, lint, tests, and plugin/package validation completed; skipped checks explained
 - [ ] No secrets, private URLs, or sensitive data committed
 - [ ] Local development secrets, if any, are supplied through supported configuration, environment variables, or SecretRefs and kept out of tracked files
+- [ ] Linked issue / route: <!-- #123, route id, or "none" -->
+- [ ] Tests run: <!-- command(s) and result, or "n/a — docs/config only" -->
+- [ ] Visual change? Screenshots attached — required before marking ready. Include light + dark and desktop + mobile where relevant. If nothing changed visually, write "No visual change".
+- [ ] Skills read (agent PRs): <!-- list, or "n/a" -->
 
 ## Related work
 
